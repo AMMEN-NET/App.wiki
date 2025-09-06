@@ -2,6 +2,13 @@ A continuación se presenta la versión final del diagrama de clases que represe
 
 <img width="2553" height="1485" alt="Class Diagram0" src="https://github.com/user-attachments/assets/ee99d4c3-c456-4284-b574-a443bfb8c02e" />
 
+
+(CLICK DERECHO Y "ABRIR IMAGEN EN NUEVA PESTAÑA" PARA UNA MEJOR VISUALIZACIÓN)
+
+
+***
+
+
 El modelo está construido siguiendo los principios de Domain-Driven Design (DDD). Cada clase cumple un rol específico dentro del dominio y se ha clasificado como Entidad, Value Object, Aggregate Root o Servicio.
 
 
