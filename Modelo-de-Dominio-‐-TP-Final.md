@@ -54,11 +54,12 @@ Se estableció a ListaSeguimiento como un Aggregate Root, ya que es la pieza cla
 
 ***
 
-El sistema se dividió en distintos bounded contexts (BC de ahora en más) para organizar mejor las responsabilidades y modelar el dominio:
+El sistema se dividió en distintos Agregados para organizar mejor las responsabilidades y modelar el dominio:
 
-BC de Usuarios: Incluye a la entidad Usuario y al Value Object PreferenciasNotificación. Se encarga de la gestión de credenciales, roles y configuraciones de usuario.
+Agregados Usuarios: Incluye a la entidad Usuario y al Value Object PreferenciasNotificación. Se encarga de la gestión de credenciales, roles y configuraciones de usuario.
 
-BC de Destinos: Contiene la entidad Destino y las respectivas puntuaciones que recibe cada uno.
+Agregados Destino Turistico: Contiene la entidad Destino y las respectivas puntuaciones que recibe cada uno.
 
-BC Notificaciones: Aquí se encuentra la ListaSeguimiento como agregado principal y la entidad Notificación. Abarcará la lógica de seguimiento y alertas al usuario.
+Agregado Notificaciones: Aquí se encuentra la ListaSeguimiento como agregado principal y la entidad Notificación. Abarcará la lógica de seguimiento y alertas al usuario.
 
+Agregado Seguimiento: Concentra la lógica relacionada con las listas personales de destinos. Su propósito es permitir que cada usuario administre los lugares turísticos que desea seguir.
