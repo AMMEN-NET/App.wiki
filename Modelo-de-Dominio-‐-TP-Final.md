@@ -18,7 +18,7 @@ Contiene atributos como nombre de usuario, nombre completo, correo, rol y foto d
 Además, guarda las preferencias de notificación, lo cual le permite a cada usuario definir si desea recibir alertas por pantalla, por correo electrónico o ambas.
 
 **DestinoTuristico**
-La clase Destino también es una Entidad, identificada por un IdDestino.
+La clase Destino es un Agreggate Root, identificado por un IdDestino.
 Representa los lugares turísticos que el usuario puede buscar, consultar y eventualmente guardar en su lista personal.
 Los destinos provienen de una API externa de datos geográficos.
 Entre sus atributos principales se encuentran nombre, país, población, coordenadas y una imagen representativa.
@@ -34,7 +34,7 @@ De esta forma, todas las interacciones relacionadas con los destinos guardados p
 
 **Notificación**
 La clase Notificación se considera una Entidad.
-Se genera en respuesta a cambios relevantes en los destinos (como la aparición de un evento nuevo o la modificación de datos importantes).
+Se genera en respuesta a cambios relevantes en los destinos.
 Una notificación está siempre asociada a un usuario, y se persiste en el sistema para mantener un historial de lo ocurrido.
 
 **PreferenciasNotificación**
