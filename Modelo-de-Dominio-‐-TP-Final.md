@@ -60,6 +60,6 @@ Agregados Usuarios: Incluye a la entidad Usuario y al Value Object PreferenciasN
 
 Agregados Destino Turistico: Contiene la entidad Destino y las respectivas puntuaciones que recibe cada uno.
 
-Agregado Notificaciones: Aquí se encuentra la ListaSeguimiento como agregado principal y la entidad Notificación. Abarcará la lógica de seguimiento y alertas al usuario.
+Agregado Notificaciones: Este se ocupa de la generación y entrega de notificaciones hacia los usuarios en función de los cambios detectados en los destinos seguidos o en eventos relacionados.
 
 Agregado Seguimiento: Concentra la lógica relacionada con las listas personales de destinos. Su propósito es permitir que cada usuario administre los lugares turísticos que desea seguir.
